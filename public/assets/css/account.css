@@ -1,0 +1,143 @@
+/* Customer account pages: dashboard, wallet, payments, PIN */
+
+.account-page { padding: 24px 0 8px; }
+.account-page h1 { margin-bottom: 4px; }
+.account-page .subtitle { margin-bottom: 20px; color: var(--muted); }
+
+.page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+.page-head h1 { margin: 0; }
+
+.btn[disabled] { opacity: 0.55; cursor: not-allowed; }
+.btn-sm { min-height: 36px; padding: 6px 12px; font-size: 0.9rem; }
+
+/* ---------- Wallet balance card (wallet page) ---------- */
+.wallet-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    color: #fff;
+    background: linear-gradient(135deg, #1e1b4b, #4f46e5);
+    border-radius: var(--radius);
+}
+.wallet-card .wallet-label { font-size: 0.9rem; color: #c7d2fe; }
+.wallet-card .wallet-amount { margin: 4px 0 14px; font-size: 2.2rem; font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
+.wallet-card .wallet-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.wallet-card .wallet-note { margin: 10px 0 0; font-size: 0.8rem; color: #c7d2fe; }
+
+/* ---------- Transaction list ---------- */
+.ledger { margin: 0; padding: 0; list-style: none; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
+.ledger li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 14px; border-bottom: 1px solid var(--border); }
+.ledger li:last-child { border-bottom: 0; }
+.ledger .l-main { min-width: 0; }
+.ledger .l-title { font-weight: 600; overflow-wrap: anywhere; }
+.ledger .l-meta { font-size: 0.8rem; color: var(--muted); overflow-wrap: anywhere; }
+.ledger .l-amount { flex: none; text-align: right; font-weight: 800; white-space: nowrap; }
+.ledger .l-bal { font-size: 0.75rem; font-weight: 400; color: var(--muted); }
+.amt-credit { color: #15803d; }
+.amt-debit { color: #b91c1c; }
+
+/* ---------- Small stat boxes ---------- */
+.stat-grid { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; margin-bottom: 20px; }
+.stat { padding: 16px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
+.stat .stat-label { font-size: 0.85rem; color: var(--muted); }
+.stat .stat-value { font-size: 1.5rem; font-weight: 800; line-height: 1.2; overflow-wrap: anywhere; }
+
+/* ---------- First-time guide ---------- */
+.tutorial { padding: 18px; margin-bottom: 20px; background: var(--primary-soft); border: 1px solid #c7d2fe; border-radius: var(--radius); }
+.tutorial h2 { margin-bottom: 6px; font-size: 1.15rem; }
+.tutorial ol { margin: 0 0 12px; padding-left: 20px; }
+.tutorial li { margin-bottom: 4px; }
+
+.quick-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 24px 0 12px; }
+.section-head h2 { margin: 0; font-size: 1.2rem; }
+
+/* ---------- Dashboard: welcome panel ---------- */
+.dash-hero {
+    padding: 22px 20px;
+    margin-bottom: 20px;
+    color: #fff;
+    background:
+        radial-gradient(circle at top right, rgba(255, 255, 255, 0.2), transparent 45%),
+        linear-gradient(135deg, #1e1b4b 0%, #4f46e5 60%, #7c3aed 100%);
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(79, 70, 229, 0.25);
+}
+.dash-hero .greeting { font-size: 0.95rem; color: #c7d2fe; }
+.dash-hero h1 { margin: 2px 0 16px; font-size: 1.6rem; color: #fff; }
+
+.dash-balance { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px; }
+.dash-balance .label { font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: #c7d2fe; }
+.dash-balance .amount { font-size: 2.3rem; font-weight: 800; line-height: 1.05; overflow-wrap: anywhere; }
+
+.dash-mini { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.dash-mini div { padding: 8px 12px; font-size: 0.85rem; color: #e0e7ff; background: rgba(255, 255, 255, 0.14); border-radius: 12px; }
+.dash-mini strong { color: #fff; }
+
+/* ---------- Dashboard: quick-action tiles ---------- */
+.tile-grid { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 22px; }
+.tile {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    padding: 14px;
+    color: var(--text);
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+.tile:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow); }
+.tile .tile-icon { display: grid; place-items: center; width: 42px; height: 42px; font-size: 1.3rem; background: var(--primary-soft); border-radius: 12px; }
+.tile strong { line-height: 1.2; }
+.tile small { color: var(--muted); }
+
+/* ---------- Dashboard: notice and search ---------- */
+.nudge {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    color: #78350f;
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    border-radius: 14px;
+}
+.nudge p { margin: 0; }
+
+.dash-search { display: flex; gap: 8px; margin-bottom: 14px; }
+.dash-search input { flex: 1; min-width: 0; }
+
+/* ---------- Page numbers ---------- */
+.pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 24px 0 8px; }
+.pagination a, .pagination span {
+    min-width: 40px;
+    padding: 8px 12px;
+    text-align: center;
+    font-weight: 600;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+.pagination a { color: var(--text); }
+.pagination a:hover { text-decoration: none; background: var(--primary-soft); }
+.pagination .current { color: #fff; background: var(--primary); border-color: var(--primary); }
+
+@media (min-width: 720px) {
+    .stat-grid { grid-template-columns: repeat(3, 1fr); }
+    .tile-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .dash-hero { padding: 28px 32px; }
+    .dash-hero h1 { font-size: 2rem; }
+    .dash-balance .amount { font-size: 3rem; }
+}

@@ -1,0 +1,27 @@
+/* Styles for login, registration and other account forms */
+
+.auth-wrap { padding: 28px 0 8px; }
+
+.auth-card { max-width: 460px; margin: 0 auto; }
+.auth-card h1 { margin-bottom: 0.25em; font-size: 1.6rem; }
+.auth-card .subtitle { margin-bottom: 20px; color: var(--muted); }
+
+.field-error { margin-top: 4px; font-size: 0.875rem; color: #b91c1c; }
+.field.has-error input { border-color: #ef4444; }
+
+.check { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
+.check input { flex: none; width: 20px; height: 20px; margin-top: 3px; }
+
+.auth-alt { margin: 16px 0 0; text-align: center; color: var(--muted); }
+
+/* Big icon on status pages (check your email, verified, expired...) */
+.status-icon { margin-bottom: 12px; font-size: 2.6rem; line-height: 1; }
+
+/* Hidden trap for spam bots: real people never see or fill this field */
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}

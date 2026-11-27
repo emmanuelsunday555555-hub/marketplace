@@ -1,0 +1,22 @@
+Variable
+operators: 
+method
+function: resuable code eg' sum(a+b+c)
+object
+event
+ 
+
+
+
+
+
+ASSIGNMENT:
+1) list de rule of vairable declaration.
+a)Valid Start Character: Names must start with a letter, an underscore (_), or a dollar sign
+b)No Leading Digits: Names cannot start with a number (e.g., 123var is invalid
+c)Allowed Characters: After the first character, names can contain letters, numbers, underscores, and dollar signs.
+2) Name 4 four javascript method and their uses 
+1)console.log(): Outputs a message or the value of a variable to the web console for debugging purposes.
+2)toUpperCase(): Converts all characters in a string to uppercase letters and returns the new string.
+3)push(): Adds one or more elements to the end of an array and returns the new length of the array.
+4)trim(): Removes whitespace from both ends of a string and returns the cleaned string.

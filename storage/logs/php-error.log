@@ -1,0 +1,31 @@
+[28-Oct-2026 10:53:33 Africa/Lagos] PHP Warning:  require(C:\xampp\htdocs\marketplace/app/views/layout/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\marketplace\public\index.php on line 5
+[28-Oct-2026 10:53:33 Africa/Lagos] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\marketplace/app/views/layout/header.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\marketplace\public\index.php:5
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\marketplace\public\index.php on line 5
+[14-Nov-2026 14:03:02 Africa/Lagos] Starting Flutterwave payment failed: No payment link was returned.
+[14-Nov-2026 14:03:34 Africa/Lagos] Starting Flutterwave payment failed: No payment link was returned.
+[14-Nov-2026 14:03:42 Africa/Lagos] Starting Flutterwave payment failed: No payment link was returned.
+[14-Nov-2026 14:06:32 Africa/Lagos] Starting Flutterwave payment failed: The payment link points to "checkout-v2.dev-flutterwave.com", which is not on our allowed list (flutterwave.com).
+[17-Nov-2026 23:17:27 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:17:27 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:17:45 Africa/Lagos] Flutterwave request failed (cURL 28): Resolving timed out after 10001 milliseconds
+[17-Nov-2026 23:17:45 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 28): Resolving timed out after 10001 milliseconds
+[17-Nov-2026 23:17:49 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:17:49 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:17:53 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:17:53 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:18:01 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:18:01 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
+[17-Nov-2026 23:18:33 Africa/Lagos] Flutterwave request failed (cURL 28): Resolving timed out after 10007 milliseconds
+[17-Nov-2026 23:18:33 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 28): Resolving timed out after 10007 milliseconds
+[17-Nov-2026 23:29:15 Africa/Lagos] Flutterwave request failed (cURL 28): Resolving timed out after 10011 milliseconds
+[17-Nov-2026 23:29:15 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 28): Resolving timed out after 10011 milliseconds
+[19-Nov-2026 11:02:17 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[19-Nov-2026 11:02:17 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
+[19-Nov-2026 11:04:26 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[19-Nov-2026 11:04:26 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
+[19-Nov-2026 11:04:31 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[19-Nov-2026 11:04:31 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
+[19-Nov-2026 11:32:23 Africa/Lagos] Flutterwave request failed (cURL 6): Could not resolve host: api.flutterwave.com
+[19-Nov-2026 11:32:23 Africa/Lagos] Starting Flutterwave payment failed: Could not reach Flutterwave (cURL error 6): Could not resolve host: api.flutterwave.com
